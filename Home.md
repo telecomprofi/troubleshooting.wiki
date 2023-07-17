@@ -41,10 +41,14 @@ Sometimes the solution to a problem creates another issue. Troubleshooters must 
 The final step is to document all steps taken. This ensures other troubleshooters will know what to do if the problem happens again. It's critical to document both the solution and the fixes that didn't work to provide a comprehensive record of the incident. Documentation will also help in creating troubleshooting checklists to quickly identify and fix potential problems.
 
 ### A flow chart showing how troubleshooting works
-A simple way to understand the troubleshooting process is with a flow diagram of troubleshooting activity and tasks.
-Other troubleshooting resources
-Troubleshooting is an iterative, trial-and-error process that is repeated until the issue is fixed. The following are some additional steps to consider for effective troubleshooting:
+![image](https://github.com/telecomprofi/troubleshooting/assets/17558124/6db92d4d-cdfa-4d8d-88bd-ec33fd8b3be0)
 
+A simple way to understand the troubleshooting process is with a flow diagram of troubleshooting activity and tasks.
+
+### Other troubleshooting resources
+
+
+Troubleshooting is an iterative, trial-and-error process that is repeated until the issue is fixed. The following are some additional steps to consider for effective troubleshooting:
 The Vendor's/3pv technical manual is a good source of troubleshooting tips.
 Troubleshooting guides might also be available.
 Other subject matter experts can have helpful ideas.
