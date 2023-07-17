@@ -61,5 +61,5 @@ It might be necessary to work with a specialist with forensics expertise as part
 
 ### Personal advise:
 
-The last resort solution if nothing above helps is to implement 'RCSS' plan:
-run in circles, scream and shout :-)
+The last resort solution if nothing above helps is to implement [WIDOID RICSAS](http://acronymsandslang.com/definition/237126/WIDOID+RICSAS-meaning.html) plan:
+Run In Circles, Scream and Shout :-)
